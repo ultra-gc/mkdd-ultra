@@ -1,0 +1,3 @@
+-I../../geckokit/geckokit/code
+-std=gnu11
+-funsigned-char

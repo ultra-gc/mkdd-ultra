@@ -1,0 +1,6 @@
+{"base": "battle",
+ "pokes": [["select_mode", {"rule_teams": 1, "rule_balloons": 1}], ["entry_waiting", {"rule_teams": 1, "rule_balloons": 1}]],
+ "pos_every": 60,
+ "race_holds": [[[600, 606, "X"], [900, 906, "X"], [1200, 1206, "Y"]], [[1500, 1506, "X"], [1800, 1806, "Y"]]],
+ "race_shots": [[], []],
+ "race_shots_every": [600, 1800, 20]}

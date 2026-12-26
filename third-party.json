@@ -1,0 +1,1229 @@
+{
+  "ultra/art/title_wallpaper.webp": {
+    "from": "url",
+    "url": "https://img3.pixhost.to/images/6998/800495736_title_wallpaper.webp",
+    "file": true,
+    "sha256": "dbd64fac9560f6d23f96edb9a28690303a26e9af3f425a60217a4be2648560e0"
+  },
+  "ultra/art/title_logo.webp": {
+    "from": "url",
+    "url": "https://img3.pixhost.to/images/6998/800495722_title_logo.webp",
+    "file": true,
+    "sha256": "725cc08ffbbb211d4e2218ccbf7358c4e3359345c3d6f95ed9be0b5c4a44ff4e"
+  },
+  "mods/skins/tarsa129-thomas-barrel-train": {
+    "from": "drive",
+    "id": "1bwB2OheOPNlYrY7c3GOFXrbTau22SWqg",
+    "sha256": "f176cd417c29fedf95445727082ea03612cc552394ec81b5ca24bfb9ffe60b7d",
+    "files": 5,
+    "bytes": 60710
+  },
+  "mods/skins/tarsa129-maid-toadette-barrel-train": {
+    "from": "drive",
+    "id": "1rrfyMw7n9HvrufhgKcmnFPpvfVrZPFV5",
+    "sha256": "b9c20ef3908df83e5eda56846e706d71763a1b8deaa35d374b55b02770f8fa15",
+    "files": 5,
+    "bytes": 59338
+  },
+  "mods/skins/tarsa129-sleigh-barrel-train": {
+    "from": "drive",
+    "id": "111S7XWXh_7s0O68P0grf1XbAxd0aWu0Q",
+    "sha256": "21ed976007f360df598329c287716c3d11bdb1f9ce96caa10dffe56fd8f593b8",
+    "files": 6,
+    "bytes": 56960
+  },
+  "mods/skins/tarsa129-crafty-barrel-train": {
+    "from": "drive",
+    "id": "1vM-o8ce4pOuMk4tAYF6GiK7KJFPSR5nA",
+    "sha256": "7783e719c2ad43695bc3f8466383d71594cdeaf9a712875af3dbda75e080e415",
+    "files": 5,
+    "bytes": 62046
+  },
+  "mods/skins/tarsa129-baby-peach": {
+    "from": "drive",
+    "id": "1b4vkSd7lj2ljH1ypJKpHcnyOHN4DHr78",
+    "sha256": "f2b75c5f049f396205bfdaf256c65fae7c6fa246114d3e121dafadacc5a3f091",
+    "files": 37,
+    "bytes": 190944
+  },
+  "mods/skins/tarsa129-baby-daisy": {
+    "from": "drive",
+    "id": "1R00AXWDMJG4fK5BzkaE6V4bEntRGrZBR",
+    "sha256": "1c47c18e23638f8c9b9f1396da23ee83c7b0e560d240f2a759d4c52bd64e158e",
+    "files": 37,
+    "bytes": 196832
+  },
+  "mods/skins/tarsa129-dry-bones": {
+    "from": "drive",
+    "id": "1nOrU22hJZaKVWxZC5mgL6samQsc9fn4W",
+    "sha256": "8f39d4336b027985fe7149d823e0496b7c8274f60d51b4f5bbab271b68bb7867",
+    "files": 35,
+    "bytes": 187772
+  },
+  "mods/skins/tarsa129-goomba": {
+    "from": "drive",
+    "id": "1-5klP1mP0--YV3JkTCi8a8wZ8zemkWXA",
+    "sha256": "c446625ee79109fd84c477eb17dbee45abcb894669ea9d5f9356a16b78575e5b",
+    "files": 32,
+    "bytes": 160770
+  },
+  "mods/skins/tarsa129-funky-kong-goomba": {
+    "from": "drive",
+    "id": "1ABkW7rBB-OzrN34Dpel0BJP_fXECD8XW",
+    "sha256": "76a52109e84943890d09ef145fbd2be047b78b22e32239f54340845608b766b5",
+    "files": 32,
+    "bytes": 167132
+  },
+  "mods/skins/tarsa129-maid-toadette": {
+    "from": "drive",
+    "id": "1YUAmXMvQHakww2-dB_9FVtUslHxCZNK4",
+    "sha256": "dc155db7dc5284f0f4051b6bb60a6c75a8d8cd1cece478bc093ef1ac7c8e24c7",
+    "files": 32,
+    "bytes": 186828
+  },
+  "mods/skins/tarsa129-postmen": {
+    "from": "drive",
+    "id": "1Kat_K3ARWSukB1vG2PtxUwC7W-fr0LtZ",
+    "sha256": "6a380f6ea3237935a6a101ba30765d8c0755bda9e6f36115f293dce6d63b4df9",
+    "files": 71,
+    "bytes": 336838
+  },
+  "mods/skins/tarsa129-rosalina": {
+    "from": "drive",
+    "id": "1gPf4SmfsjkKhl_dTVHE-N2Cxn6ftQkR3",
+    "sha256": "f77f438c2ca2b7c6b046e848d1cd79d1559c5313d735c5e51204c4e893bd5816",
+    "files": 35,
+    "bytes": 202738
+  },
+  "mods/skins/crow8028-character-textures": {
+    "from": "drive",
+    "id": "1Brps-21TbK3tMDt7DShTd8YbAhfSJ-HF",
+    "sha256": "0ce630eda3b6a29c5d7106543fcfcbb2b63032fc9e07c9fa7650ce65c86a2681",
+    "files": 159,
+    "bytes": 1897127
+  },
+  "mods/skins/crow8028-rainbow-yoshi": {
+    "from": "drive",
+    "id": "1yNNewJIXtoejrlR7E39j1_QfDw-uCXdm",
+    "sha256": "4cd1ab57f616c6b3996b724f95b92bc2d68bdb28f03cae2bf1c288c635a4efc9",
+    "files": 15,
+    "bytes": 60595
+  },
+  "mods/skins/crow8028-kirby": {
+    "from": "drive",
+    "id": "19KrbG6gbOIIaX91ydBLxou34U638hzfB",
+    "sha256": "a92a42dc86ffdb805aca8ddd15e34b60b219e9731942b580eb2609010f27364f",
+    "files": 21,
+    "bytes": 415452
+  },
+  "mods/skins/crow8028-crown-kart": {
+    "from": "drive",
+    "id": "1NquvcYkBIVsIDWjLg49r1Z-3-9iCVDgV",
+    "sha256": "81ae5109a6009787c8dafd07fe05431b2286d03f3aa32938fdae610910376e23",
+    "files": 2,
+    "bytes": 52439
+  },
+  "mods/skins/whipinsnapper-homie-bowser": {
+    "from": "drive",
+    "id": "1sfYUrS3ljnF6EChqfVVGwBQSznQAsvSV",
+    "sha256": "b1bc0110586531290652650e21f56044b53532bc478a4db8f368076cd2813924",
+    "files": 5,
+    "bytes": 110641
+  },
+  "mods/skins/nsbwdx-standard-mr": {
+    "from": "drive",
+    "id": "16HkIe1CuQfLzfa0LWwy-Bj455Uj6pcB2",
+    "sha256": "86156d46931c4d4795a7a34ef3b6a2620955e97dea3d0d0edbedb0f014ce342b",
+    "files": 2,
+    "bytes": 38200
+  },
+  "mods/skins/insidious-dry-bowser-jr": {
+    "from": "drive",
+    "id": "1wygHQNUC69mzoCDsz9xtWuXFrNwb4bRP",
+    "sha256": "f332c9e32144fc127b6bcea824a6e25231a181ffb455780e382f49091bfa42f7",
+    "files": 43,
+    "bytes": 274692
+  },
+  "mods/skins/insidious-king-bob-omb": {
+    "from": "drive",
+    "id": "1dab0SY21jC3OnK3mE8oEZXfpNnYkFexC",
+    "sha256": "63bff930958b55e996e66f6ae72bf3a6932792dcbabf4140535fab983c0a72d6",
+    "files": 22,
+    "bytes": 131522
+  },
+  "mods/skins/luvrosiv-malon": {
+    "from": "drive",
+    "id": "13IOL5PbnJeNF4VhnvwOIt9Td7OrJM0Ca",
+    "sha256": "7f8945fa5e769b4661aefc8dd139ad41cfe733fe9e7794d367d4064cbac0ec4b",
+    "files": 13,
+    "bytes": 146613
+  },
+  "mods/skins/luvrosiv-tom-nook-isabelle": {
+    "from": "drive",
+    "id": "1Iq2fYMgOAEqd1b0TttW098GiwZ49C9pz",
+    "sha256": "6dd46e62fcd115bba251f14363dce7eb25ecf4fe44c81d0e8ac74165d2aeea1b",
+    "files": 7,
+    "bytes": 141020
+  },
+  "mods/skins/ngt-sm64-mario": {
+    "from": "url",
+    "url": "https://gamebanana.com/dl/811229",
+    "sha256": "7a70d1dcbdf4221523e1b691d24659c8b2ee735e23716e94ff528715a0ae8bfe",
+    "files": 5,
+    "bytes": 68128
+  },
+  "mods/skins/ngt-sm64-luigi": {
+    "from": "url",
+    "url": "https://gamebanana.com/dl/811216",
+    "sha256": "7813119407af63402b431e2700b76ce899410d809b4b01debf1c4489c8bf83b5",
+    "files": 2,
+    "bytes": 44448
+  },
+  "mods/skins/ezksupernova-shy-guy": {
+    "from": "url",
+    "url": "https://gamebanana.com/dl/1768343",
+    "sha256": "f86ef7dfd911b95c5ef86031e80b92bda08f7f933c91e15f8a70539de409fb64",
+    "files": 30,
+    "bytes": 792384
+  },
+  "mods/skins/some-crappy-edits-donkey-kong-jr": {
+    "from": "url",
+    "url": "https://gamebanana.com/dl/1433400",
+    "sha256": "3bac8c8cae77df1df68bcc6035f06ae30be4537cda82d84fc65564155aa82629",
+    "files": 8,
+    "bytes": 144845
+  },
+  "mods/skins/rain-weatherly-delorean": {
+    "from": "drive",
+    "id": "1HDIxTVQfRCO8DHI0AAn3LlY5BcrCqf3y",
+    "sha256": "1a797be0b226102325292f86ba8237e187dc1bfa653d25f9f832f0b502fac314",
+    "files": 6,
+    "bytes": 67988
+  },
+  "mods/skins/thijsfire-robo-mario": {
+    "from": "mega",
+    "link": "https://mega.nz/file/ys5hiQCZ#GkWSlKB2PKLGWQQ5A139jNeqDZnQheNcDwPpdir7hSg",
+    "sha256": "a9d884dea4c5ea33f8f6f1dd3bef15ef497233f89cd3f32fd2146da74c0bc7a4",
+    "files": 29,
+    "bytes": 128467
+  },
+  "mods/skins/thijsfire-robo-mario-kart": {
+    "from": "mega",
+    "link": "https://mega.nz/file/C5plCKrb#EA46RRFStI4PCK1Me8EgKSQpESrHrpLS4yP4TnasoQ8",
+    "sha256": "cce74cd6eef70ef2f77234c9a895b733a136e7ee9ee9998ff34982a4a050c019",
+    "files": 7,
+    "bytes": 76386
+  },
+  "mods/skins/thijsfire-robo-luigi": {
+    "from": "mega",
+    "link": "https://mega.nz/file/u9wgyRRL#MsZPdA3vHQbVQEr-XLMEsvymNAMI-c2g00Njs4zZYoM",
+    "sha256": "2d062bd54171b6210cb6a21633ed3f440a13855c53ef7e64961e07c825488444",
+    "files": 25,
+    "bytes": 107443
+  },
+  "mods/skins/thijsfire-robo-luigi-kart": {
+    "from": "mega",
+    "link": "https://mega.nz/file/3oo0FABR#7Tp-5mk26r63y6qIl3TteczRqbXLAsPSjkSLyA_dr2k",
+    "sha256": "93f24fe45029e6f511519fec2c759968b4b095bca1485b27c4eba6304b6ddca3",
+    "files": 7,
+    "bytes": 76422
+  },
+  "mods/skins/thijsfire-sailor-koopa": {
+    "from": "mega",
+    "link": "https://mega.nz/file/PoIUXLLJ#5dhGpRY6BhPMsfpRyFh2NR_jXJq6p68d11AszV87aTQ",
+    "sha256": "e27abada1b1ca5c83b584bf4e4abfbfec1e0e1f783becb3677730bdc8be99750",
+    "files": 26,
+    "bytes": 118239
+  },
+  "mods/skins/thijsfire-bumble-v": {
+    "from": "mega",
+    "link": "https://mega.nz/file/344jTTia#Db8l9dmG86sBTggVaK-rWGbGCBep88BsZE6VTzJcLj8",
+    "sha256": "16114d26b9e8aafa9be81da0702909dc63424a98537d2d9004d86d7df97da3b8",
+    "files": 7,
+    "bytes": 90938
+  },
+  "mods/skins/thijsfire-minecart-yoshi": {
+    "from": "mega",
+    "link": "https://mega.nz/file/fphx0KAI#gS_GClKVvZXEWQ9Y7PaAdhW2DzYC2FN5vFTB3lef6Oc",
+    "sha256": "64a002bb3f6d435906ea80e4573d0c229f95220ced96c339f94e82581398c255",
+    "files": 7,
+    "bytes": 76966
+  },
+  "mods/skins/m64-landship": {
+    "from": "mega",
+    "link": "https://mega.nz/file/kEpGkYjB#bwtLzLBmQJjCYHi37QH-UIn_JWzVp82TYmJj8V46otI",
+    "sha256": "3ae0879c2dbb55f9b70488d8863f8301fdd9aaba1e40f6b248a4513fea28d158",
+    "files": 7,
+    "bytes": 106366
+  },
+  "mods/skins/m64-bolt-buggy": {
+    "from": "mega",
+    "link": "https://mega.nz/file/sdwilLBb#zIez3BwmXYJjAWOR79181wGZhzFWFCVcDYLfboNYSZs",
+    "sha256": "1b19a97d40c00282b5427e5f75b1e40e8caceabcf247a229a4146122d2f63671",
+    "files": 5,
+    "bytes": 68290
+  },
+  "mods/skins/m64-birthday-girl": {
+    "from": "mega",
+    "link": "https://mega.nz/file/FMxWSbZC#aJD2SNGtvw_KkKZJ4yrEbjQEGgh6Mm_dlVjS9qdf4KI",
+    "sha256": "134d27ea360357fd5f6cabae78fa97572fe9954b5311445cbf95dd5ee39defaa",
+    "files": 6,
+    "bytes": 73000
+  },
+  "mods/tracks/race/snes-mario-circuit-1": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/1 - SNES/SNES-MarioCircuit1 (Normal Version)",
+    "root": "trackinfo.ini",
+    "sha256": "0af5f005c0b9f375411a36a920c7341611f411b65bc8094c2a831506f5cea90b",
+    "files": 30,
+    "bytes": 9937027
+  },
+  "mods/tracks/race/ds-cheep-cheep-beach": {
+    "from": "drive",
+    "id": "1XiUZqCmskShkCTdOcJ0DAERJUgE2Nanc",
+    "root": "trackinfo.ini",
+    "sha256": "5a3ec529edb91a7f2f5acda97f38026d435a9d17af16568c0b960aaa64d26a73",
+    "files": 31,
+    "bytes": 50192583
+  },
+  "mods/tracks/race/n64-kalimari-desert": {
+    "from": "drive",
+    "id": "1yBMVwqSC8fAkaY_mVRxCMoOqaB2M36eG",
+    "root": "trackinfo.ini",
+    "sha256": "05369c07eba6b8528651e7fb56f0eb96326265335374623a46a7419aad2ee560",
+    "files": 31,
+    "bytes": 22592396
+  },
+  "mods/tracks/race/gba-bowser-castle-1": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/3 - GBA/GBA-BowserCastle1",
+    "root": "trackinfo.ini",
+    "sha256": "3e05a0d908230c79f6f3329df19eb5c9bcf198cb55e76af182a92ef8e1a7f7be",
+    "files": 30,
+    "bytes": 17014048
+  },
+  "mods/tracks/race/ds-shroom-ridge": {
+    "from": "drive",
+    "id": "1GD-4g6baILuAISpVskVA5CPLCxB0be7i",
+    "root": "trackinfo.ini",
+    "sha256": "4a997d119824522cd34d64671f39fd0a35656e763e1aef5578884088c8b1c8f4",
+    "files": 6,
+    "bytes": 21473437
+  },
+  "mods/tracks/race/n64-choco-mountain": {
+    "from": "drive",
+    "id": "1tYy4tKFu_l34x57jn9r2iG4s9QMRU1T4",
+    "root": "trackinfo.ini",
+    "sha256": "6affe7977357a10ff60be9a29092373e9d39d42a54b78fe6765e73f4c9adf4be",
+    "files": 30,
+    "bytes": 32645132
+  },
+  "mods/tracks/race/snes-ghost-valley-2": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/1 - SNES/SNES-GhostValley2",
+    "root": "trackinfo.ini",
+    "sha256": "a69cfdffe151666f371eaf9d2c5d491ed2c201c2e76fdb916cd4b3c35996c2ed",
+    "files": 30,
+    "bytes": 10422349
+  },
+  "mods/tracks/race/3ds-music-park": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/7- 3DS/3DS-MusicPark",
+    "root": "trackinfo.ini",
+    "sha256": "8e8c6e90d6c45d8529257348544e2e44da4ed25f9c589bcb8a579cd6a9f77ba1",
+    "files": 30,
+    "bytes": 13868317
+  },
+  "mods/tracks/race/n64-sherbet-land": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/2 - N64/N64-SherbetLand",
+    "root": "trackinfo.ini",
+    "sha256": "9c250012abeec0f119fdf845411203dce022bf74e812bd4a100db5a727f5729e",
+    "files": 30,
+    "bytes": 20013884
+  },
+  "mods/tracks/race/wii-daisy-circuit": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/6 - Wii/Wii-DaisyCircuit",
+    "root": "trackinfo.ini",
+    "sha256": "becdfcdc973ab4f830c49516f383a14f43df8ee646d23894f00c6ab8623217c0",
+    "files": 30,
+    "bytes": 19263362
+  },
+  "mods/tracks/race/ds-tick-tock-clock": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/5 - DS/DS-TickTockClock",
+    "root": "trackinfo.ini",
+    "sha256": "3d5caaf5c8a577757ed95f0a4199e34f819dc3097c3ad54f6d48e1a2bd595563",
+    "files": 30,
+    "bytes": 13911157
+  },
+  "mods/tracks/race/3ds-piranha-plant-slide": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/7- 3DS/3DS-PiranhaPlantSlide",
+    "root": "trackinfo.ini",
+    "sha256": "48d72e50c9966eb95f81afafe2cf31ba9ca366a9066c110923ef717e16ed933e",
+    "files": 30,
+    "bytes": 17596784
+  },
+  "mods/tracks/race/wii-moonview-highway": {
+    "from": "drive",
+    "id": "1YZS3_-2LkkhhUjh6SbdQxeKlBd_3XBKt",
+    "root": "trackinfo.ini",
+    "sha256": "f4bbc8bfe5230cdb26c48bc7c51cd17bdb5db25bff80eea2baf95ce7020392c9",
+    "files": 30,
+    "bytes": 82258121
+  },
+  "mods/tracks/race/gba-lakeside-park": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/3 - GBA/GBA-LakesidePark",
+    "root": "trackinfo.ini",
+    "sha256": "136741bded94fbf2738d96c4d16e7a6f0a508f72535fee1fca358a624846b4b5",
+    "files": 30,
+    "bytes": 16371391
+  },
+  "mods/tracks/race/ds-bowser-castle": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/5 - DS/DS-BowserCastle",
+    "root": "trackinfo.ini",
+    "sha256": "783235ad5355ef1e3956eaef3c896ea40426a24c7438e8811ef0ffc14e4bf32d",
+    "files": 30,
+    "bytes": 15735525
+  },
+  "mods/tracks/race/n64-rainbow-road": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/2 - N64/N64-RainbowRoad (Normal Version)",
+    "root": "trackinfo.ini",
+    "sha256": "8acd46796bab601cb31c48f0c6624a6a2264441379a80b2cb1ed9c037bdf00d0",
+    "files": 29,
+    "bytes": 11447591
+  },
+  "mods/tracks/race/gba-peach-circuit": {
+    "from": "drive",
+    "id": "1okjkYw0Y6U6EOR7t-udDFWLIyZppRoMu",
+    "root": "trackinfo.ini",
+    "sha256": "502e2552b99016115903344862561e647b642625e5dfceda1178194f6c35119a",
+    "files": 31,
+    "bytes": 38960328
+  },
+  "mods/tracks/race/ds-yoshi-falls": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/5 - DS/DS-YoshiFalls",
+    "root": "trackinfo.ini",
+    "sha256": "9196ab29f08ab4b4904d14df7497f424360ab782ec9e607194e8e466024fdf75",
+    "files": 30,
+    "bytes": 14602395
+  },
+  "mods/tracks/race/wii-luigi-circuit": {
+    "from": "drive",
+    "id": "1s9kH2we2yEfrjaWW71y0PfScgjmwXh7r",
+    "root": "trackinfo.ini",
+    "sha256": "3fe5f1301815081c4b5034208401addec6a7c5a6e5867d7804602807d98e1a3a",
+    "files": 30,
+    "bytes": 56315612
+  },
+  "mods/tracks/race/3ds-daisy-hills": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/7- 3DS/3DS-DaisyHills",
+    "root": "trackinfo.ini",
+    "sha256": "ef2e9227b6f627d741e604939c87fd2f52fea7686779c4ce7af42d15885c205c",
+    "files": 30,
+    "bytes": 13924283
+  },
+  "mods/tracks/race/3ds-mario-circuit": {
+    "from": "drive",
+    "id": "1QurSFrA3pWBmFqMp8GijpzIiQ6WV8MeE",
+    "root": "trackinfo.ini",
+    "sha256": "7b4dec93a91998a246e4e1a714a7e14bab40d6f30f5269bafec71d2bf14abc9c",
+    "files": 31,
+    "bytes": 18258090
+  },
+  "mods/tracks/race/wii-coconut-mall": {
+    "from": "drive",
+    "id": "16Tfi2Jv4vgG7HzFIJu8_7HnLP8FhpGIx",
+    "root": "trackinfo.ini",
+    "sha256": "f553f40f4df712f71d34a99c65f15c91258755b8b36bc7646e8f5bcc0d1aee56",
+    "files": 30,
+    "bytes": 48003417
+  },
+  "mods/tracks/race/gba-sky-garden": {
+    "from": "drive",
+    "id": "1r2LUmcDrdN_NZR1BRYdsd0PpSFAguDIY",
+    "root": "trackinfo.ini",
+    "sha256": "db2413ffc693fb048623fb9288540876a05078e9d8891939b8e1e74826ea53db",
+    "files": 30,
+    "bytes": 12654087
+  },
+  "mods/tracks/race/ds-waluigi-pinball": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/5 - DS/DS-WaluigiPinball",
+    "root": "trackinfo.ini",
+    "sha256": "5e0639604f773b9d298ca1d8b6e2502c762a16ea088a67aa501a8b757ff16827",
+    "files": 30,
+    "bytes": 14690442
+  },
+  "mods/tracks/race/gba-snow-land": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/3 - GBA/GBA-SnowLand",
+    "root": "trackinfo.ini",
+    "sha256": "9be2c6a6c9bc242056aacf376ff666bf2fe5a7b768d65948af6157efbaa74e84",
+    "files": 30,
+    "bytes": 13211371
+  },
+  "mods/tracks/race/snes-choco-island-2": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/1 - SNES/SNES-ChocoIsland2",
+    "root": "trackinfo.ini",
+    "sha256": "41fbc5a8bf016b1a57785b8d9458983785d014caf8c8abb4b807dd96b733413b",
+    "files": 30,
+    "bytes": 12858079
+  },
+  "mods/tracks/race/n64-wario-stadium": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/2 - N64/N64-WarioStadium",
+    "root": "trackinfo.ini",
+    "sha256": "e30378477dd9be20e8ff30834b8abc027264a8374bb9d9a14746a3ff4d111b3d",
+    "files": 30,
+    "bytes": 20088618
+  },
+  "mods/tracks/race/3ds-neo-bowser-city": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/7- 3DS/3DS-NeoBowserCity",
+    "root": "trackinfo.ini",
+    "sha256": "fc23859942769e4c259608cb9169821148c493363c801242fcc5ee8f33e977d0",
+    "files": 30,
+    "bytes": 13976782
+  },
+  "mods/tracks/race/3ds-dk-jungle": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/7- 3DS/3DS-DKJungle",
+    "root": "trackinfo.ini",
+    "sha256": "4da0822116dc073b79b0c76ca7b8658bb6318e85da63b36670cb9fcd50382426",
+    "files": 30,
+    "bytes": 15284320
+  },
+  "mods/tracks/race/n64-banshee-boardwalk": {
+    "from": "drive",
+    "id": "1_otStmDU-DXRizZzxU2GjyxtloM3Z0Fo",
+    "root": "trackinfo.ini",
+    "sha256": "804fcecadbb5a32de8a02f9f429e1ab10e6cb1ade79d156000ed601f21b9b8ae",
+    "files": 31,
+    "bytes": 15369469
+  },
+  "mods/tracks/race/gba-bowser-castle-4": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/3 - GBA/GBA-BowserCastle4 (Normal Version)",
+    "root": "trackinfo.ini",
+    "sha256": "7ca0b79d0d45fb58c007d2940860added27ba0462dceb818cb574bf2e1ce5444",
+    "files": 30,
+    "bytes": 17358842
+  },
+  "mods/tracks/race/snes-rainbow-road": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/1 - SNES/SNES-RainbowRoad",
+    "root": "trackinfo.ini",
+    "sha256": "df929964403e0cdf2c2b69de2357599e365c83e9368a26941f0c351bf8cd56b8",
+    "files": 30,
+    "bytes": 13388317
+  },
+  "mods/tracks/race/n64-koopa-troopa-beach": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/2 - N64/N64-KoopaTroopaBeach",
+    "root": "trackinfo.ini",
+    "sha256": "a7977b0d3cb924843ecd7fc374cd274b21bda476af6068c655ea01608d5a197c",
+    "files": 30,
+    "bytes": 19199176
+  },
+  "mods/tracks/race/snes-mario-circuit-2": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/1 - SNES/SNES-MarioCircuit2",
+    "root": "trackinfo.ini",
+    "sha256": "d655c15c90ace84d3682a0681d80e81d0162d1c7a52ea2f05b7c6e65034b443a",
+    "files": 30,
+    "bytes": 10064346
+  },
+  "mods/tracks/race/3ds-shy-guy-bazaar": {
+    "from": "drive",
+    "id": "1PE4zUaRBQKOFd0IFz2PZBcZpE_XyXK6L",
+    "root": "trackinfo.ini",
+    "sha256": "7bcea9cfef83a946400cb2ed965a96e12b186092eade78b2d16eca687554c021",
+    "files": 31,
+    "bytes": 18956425
+  },
+  "mods/tracks/race/wii-mushroom-gorge": {
+    "from": "pixeldrain",
+    "id": "YquBBp8e",
+    "root": "trackinfo.ini",
+    "sha256": "52070842bd81361b0a7553a7110133e83d21c3c69842650e85c51e4cfbc264ac",
+    "files": 30,
+    "bytes": 15227715
+  },
+  "mods/tracks/race/n64-toads-turnpike": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/2 - N64/N64-ToadsTurnpike",
+    "root": "trackinfo.ini",
+    "sha256": "e47d9e1e9bb3f10442d6a22ef782e37146b6bb24cefc0f71fb113db2c01ff6d3",
+    "files": 64,
+    "bytes": 27663888
+  },
+  "mods/tracks/race/wii-mario-circuit": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/6 - Wii/Wii-MarioCircuit",
+    "root": "trackinfo.ini",
+    "sha256": "e5aa6fa839ca27e05e41667e55c75954385c82fe50a99bf64d7dce7abf9eaf20",
+    "files": 30,
+    "bytes": 18990756
+  },
+  "mods/tracks/race/snes-donut-plains-2": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/1 - SNES/SNES-DonutPlains2",
+    "root": "trackinfo.ini",
+    "sha256": "9577c194b8df00b901bff929bef49275c26e761c137defa05d633c3c4aaf2abf",
+    "files": 30,
+    "bytes": 9713957
+  },
+  "mods/tracks/race/gba-boo-lake": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/3 - GBA/GBA-BooLake",
+    "root": "trackinfo.ini",
+    "sha256": "9b58674825363f2950d84de63cf0b83dce5c5dd35d5c00680b5554d1ed8182ce",
+    "files": 30,
+    "bytes": 15773541
+  },
+  "mods/tracks/race/ds-dk-pass": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/5 - DS/DS-DKPass",
+    "root": "trackinfo.ini",
+    "sha256": "3daf556ed39ff89dd2a82971fa2596f7f40dabbac5c02ca3842e646aa4a9f3bf",
+    "files": 30,
+    "bytes": 16486138
+  },
+  "mods/tracks/race/gba-yoshi-desert": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/3 - GBA/GBA-YoshiDesert",
+    "root": "trackinfo.ini",
+    "sha256": "249aed2c8eaaa38f859d2aa1548b92311f2bd853f3ac4e538fb2c195d87d2335",
+    "files": 30,
+    "bytes": 16467973
+  },
+  "mods/tracks/race/wii-koopa-cape": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/6 - Wii/Wii-KoopaCape",
+    "root": "trackinfo.ini",
+    "sha256": "5a5b36b7c17a5ea02ffa166e8b74adb3d948e040ba92269a28a930dbb5b19430",
+    "files": 30,
+    "bytes": 13408294
+  },
+  "mods/tracks/race/snes-bowser-castle-3": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/1 - SNES/SNES-BowserCastle3 (Normal Version)",
+    "root": "trackinfo.ini",
+    "sha256": "b1ec45723d550b94377d4854774bde7c4f468cfb0eeae4be7868d996b126e485",
+    "files": 30,
+    "bytes": 12096309
+  },
+  "mods/tracks/race/ds-peach-gardens": {
+    "from": "mediafire",
+    "url": "https://www.mediafire.com/file/1tt5he9vkp663yr",
+    "root": "trackinfo.ini",
+    "sha256": "98d99e7749af54b5112fb8f90fad5cc5b7c06b72dd6c8b6f65d522c8567fc1cd",
+    "files": 9,
+    "bytes": 15820439
+  },
+  "mods/tracks/race/snes-vanilla-lake-2": {
+    "from": "drive",
+    "id": "11vJW68KgfxbZIRBPDugQXpNoQYODxDdN",
+    "root": "trackinfo.ini",
+    "sha256": "71f8c004273b4548661d50d589f6595ac5bcf2dbd0ec464c5e00222bf40a8167",
+    "files": 9,
+    "bytes": 12178881
+  },
+  "mods/tracks/race/3ds-bowsers-castle": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/7- 3DS/3DS-BowsersCastle",
+    "root": "trackinfo.ini",
+    "sha256": "f4cd88d80a463507e7e8a2993e085c7f6c311e1932b21ceb35760bf9fa7c1ee0",
+    "files": 30,
+    "bytes": 17180388
+  },
+  "mods/tracks/race/wii-rainbow-road": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/6 - Wii/Wii-RainbowRoad",
+    "root": "trackinfo.ini",
+    "sha256": "16a05f3ee1f9eaaf69baf724b9a0e389a0c3cc1359ccc5469ccb3de07ce970e3",
+    "files": 30,
+    "bytes": 22445959
+  },
+  "mods/tracks/race/ds-figure-8-circuit": {
+    "from": "drive",
+    "id": "12h2pHeAyGKqzxqBk6oZSdxHSiRTGXILD",
+    "root": "trackinfo.ini",
+    "sha256": "adc5e74559c0f7c50bc791c22289f4ef89de594bfd7892fd932cfd8945f44efd",
+    "files": 31,
+    "bytes": 50875466
+  },
+  "mods/tracks/race/3ds-cheep-cheep-lagoon": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/7- 3DS/3DS-CheepCheepLagoon",
+    "root": "trackinfo.ini",
+    "sha256": "b9d3470a9f2f5dd0184f6dfa2c4ff41e964d81f804df42877c0042561c611e03",
+    "files": 30,
+    "bytes": 17663978
+  },
+  "mods/tracks/race/wii-moo-moo-meadows": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/6 - Wii/Wii-MooMooMeadows",
+    "root": "trackinfo.ini",
+    "sha256": "8b20de706fa2c7e0464b9a785b1c32f786fc4eebb360f00ea0325235800c5a9f",
+    "files": 30,
+    "bytes": 19067748
+  },
+  "mods/tracks/race/gba-luigi-circuit": {
+    "from": "drive",
+    "id": "1AVVbyv_chYagY4OuDw2_TyA0TkhkyJvu",
+    "root": "trackinfo.ini",
+    "sha256": "9d7bb4c2adffdcfc215569716049cdeb27a7176b70605efa768079fcda9ea8ff",
+    "files": 31,
+    "bytes": 17529252
+  },
+  "mods/tracks/race/snes-choco-island-1": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/1 - SNES/SNES-ChocoIsland1",
+    "root": "trackinfo.ini",
+    "sha256": "70f2bf98f241dc6f1ab12e5fd4d5b5524bd17fe8eb1d0bfffb1a5d9dfe4b64ba",
+    "files": 30,
+    "bytes": 12590161
+  },
+  "mods/tracks/race/ds-delfino-square": {
+    "from": "drive",
+    "id": "1Jl_E8Lq2QgeV4ynbuhaehsjfyj7pmhgr",
+    "root": "trackinfo.ini",
+    "sha256": "4bb1691d6323403e7d80316204a5b584d69218eda24b797cac70e8a46ddf7970",
+    "files": 32,
+    "bytes": 49852332
+  },
+  "mods/tracks/race/wii-warios-gold-mine": {
+    "from": "pixeldrain",
+    "id": "VVXNm85T",
+    "root": "trackinfo.ini",
+    "sha256": "f65d04a3beecd10f02d5a045d725f3c0a2acba43c661c1a1f3868d3c2eec5b37",
+    "files": 30,
+    "bytes": 21474246
+  },
+  "mods/tracks/race/gba-bowser-castle-2": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/3 - GBA/GBA-BowserCastle2",
+    "root": "trackinfo.ini",
+    "sha256": "7ef0f27e78125137a4dd31ba053a7efa1c6c849623c214bbb0bbf4e692fb47d9",
+    "files": 30,
+    "bytes": 17260905
+  },
+  "mods/tracks/race/n64-royal-raceway": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/2 - N64/N64-RoyalRaceway",
+    "root": "trackinfo.ini",
+    "sha256": "421ce651260aff990f4d6b0a3f280adda298ce07665ac367dbf85e197fb53cb5",
+    "files": 30,
+    "bytes": 22212513
+  },
+  "mods/tracks/race/wii-maple-treeway": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/6 - Wii/Wii-MapleTreeway",
+    "root": "trackinfo.ini",
+    "sha256": "6a2a593430df20d0ae74ba4c6aabdf7d7c7a173e57a1f4c330987041df78111b",
+    "files": 30,
+    "bytes": 20283525
+  },
+  "mods/tracks/race/snes-mario-circuit-4": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/1 - SNES/SNES-MarioCircuit4",
+    "root": "trackinfo.ini",
+    "sha256": "23b42f5dd15b4c208f3d7f8f1b765c7dea93e4eb419c570b130aa2f94eab1c00",
+    "files": 30,
+    "bytes": 10239498
+  },
+  "mods/tracks/race/ds-airship-fortress": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/5 - DS/DS-AirshipFortress",
+    "root": "trackinfo.ini",
+    "sha256": "f0006e2b55fe9861d3026a903088d48b666a446343ed7b2ee4b6fb661d63667f",
+    "files": 30,
+    "bytes": 21920523
+  },
+  "mods/tracks/race/3ds-rosalinas-ice-world": {
+    "from": "drive",
+    "id": "1gfYyfHa2CCci9EyDSaF6Zj2wDE8WhM_6",
+    "root": "trackinfo.ini",
+    "sha256": "90d4a19c3b313c06f26894f5a34b910e928d39dd274aa4ffb5d9779b4f2d9c9f",
+    "files": 6,
+    "bytes": 41602985
+  },
+  "mods/tracks/race/n64-dks-jungle-parkway": {
+    "from": "mediafire",
+    "url": "https://www.mediafire.com/?fn68rzs53kk49ph",
+    "root": "trackinfo.ini",
+    "sha256": "4f6f2d67a3a91484562e41f1f6397035b5d628b2679b8479a22ebda4177c09fe",
+    "files": 7,
+    "bytes": 3736006
+  },
+  "mods/tracks/race/wii-bowsers-castle": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/6 - Wii/Wii-BowsersCastle",
+    "root": "trackinfo.ini",
+    "sha256": "d2ba9e5d902f4f155702cdeb47ce3fe122dca8dfd8575bb1296c241e928f03c3",
+    "files": 30,
+    "bytes": 22203815
+  },
+  "mods/tracks/race/ds-rainbow-road": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/5 - DS/DS-RainbowRoad (Normal Version)",
+    "root": "trackinfo.ini",
+    "sha256": "fad9371f35dbcc900a91d2378fa0f1ab352fcea87c2ab9ece7997b9f650f4f91",
+    "files": 30,
+    "bytes": 17694926
+  },
+  "mods/tracks/race/n64-luigi-raceway": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/eqByWQQS#Qw-MxM5p5XwT8RwUZvIf5A",
+    "inside": "N64 Luigi Raceway (v1.1).zip",
+    "root": "trackinfo.ini",
+    "sha256": "b454e7fbbb3061043296e8c0e2135fa33eca0feca2bfd26f6671c74174f64ad6",
+    "files": 10,
+    "bytes": 6844833
+  },
+  "mods/tracks/race/gba-shy-guy-beach": {
+    "from": "drive",
+    "id": "18eWk2lfekcUYtHrSiDyL9iFqv0Uxl-Dq",
+    "root": "trackinfo.ini",
+    "sha256": "b317be5a0db5b7e168b80c351138eb7a12c318a7b1fe3802cb1bcbdb6b6f1917",
+    "files": 31,
+    "bytes": 19953992
+  },
+  "mods/tracks/race/ds-mario-circuit": {
+    "from": "drive",
+    "id": "1Pg4_CEMRvdddxwdgTRAhNwUcCh9ncCoc",
+    "root": "trackinfo.ini",
+    "sha256": "c4d6a1e5d74a54c322a3dcccbd83e3200a523cb42661f4aa34c1ea98db27a867",
+    "files": 31,
+    "bytes": 47540607
+  },
+  "mods/tracks/race/gp-mario-beach": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/4 - GP/GP-MarioBeach",
+    "root": "trackinfo.ini",
+    "sha256": "42e8b57fa51f2b33ad2a6606bfe77574f1d9bad99fb41985fa105a201b81164d",
+    "files": 30,
+    "bytes": 21128773
+  },
+  "mods/tracks/race/3ds-toad-circuit": {
+    "from": "drive",
+    "id": "1mtrPcNpYInB14IcS0dxxeFNgKCtUZmRE",
+    "root": "trackinfo.ini",
+    "sha256": "aeab03c9141e09dd4b21945b911886627cb805bc919b3aba55305636b4fe0177",
+    "files": 31,
+    "bytes": 17569957
+  },
+  "mods/tracks/race/snes-mario-circuit-3": {
+    "from": "drive",
+    "id": "1DiPNv9nnossCTielNiNh8ANbVx2dqN7F",
+    "root": "trackinfo.ini",
+    "sha256": "5307afa218a14af245343ddcffde65e937951278ea153244208278241df44a39",
+    "files": 30,
+    "bytes": 72077914
+  },
+  "mods/tracks/race/wii-toads-factory": {
+    "from": "drive",
+    "id": "1_soAcRwyf28O2QzBB5PoE9Xym1wh49Uu",
+    "root": "trackinfo.ini",
+    "sha256": "2c24a77f634760c9ce86773cfa1066ea8188c396d6265dc633af0905f6d02e9c",
+    "files": 6,
+    "bytes": 30472675
+  },
+  "mods/tracks/race/n64-frappe-snowland": {
+    "from": "drive",
+    "id": "1nODvs-33KPpUgYW8j88ltrR38RrW2PXV",
+    "root": "trackinfo.ini",
+    "sha256": "fd3021dda2b6ee0d1880a9790eeefc803f73f5021728b627ec07e9dcb93ed651",
+    "files": 31,
+    "bytes": 18734662
+  },
+  "mods/tracks/race/gba-riverside-park": {
+    "from": "drive",
+    "id": "1PIia9-XfqtXIAHrPxlGas04IPg5VuhKo",
+    "root": "trackinfo.ini",
+    "sha256": "07f202d531f4d4749d29dd17acf659ebf178df2f626de775e2cbf27ec5c6bce4",
+    "files": 31,
+    "bytes": 23206563
+  },
+  "mods/tracks/race/ds-desert-hills": {
+    "from": "drive",
+    "id": "1SIQ0HTKsOPdjIDRORX1sTTChJOyIPm-r",
+    "root": "trackinfo.ini",
+    "sha256": "61d6c1eb3e7e4585cb0f256cf9659b6ead21610f94a9c0cf0a85185bcfcce6bf",
+    "files": 30,
+    "bytes": 46680804
+  },
+  "mods/tracks/race/n64-yoshi-valley": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/PzAG3QJQ#Ws_IdUSwGC8f96Ec6KkxoA",
+    "root": "trackinfo.ini",
+    "sha256": "0904c62a2e95a4e2c0b5e5e571a10294933f40f29d1211f5d2ae3ee27965d26b",
+    "files": 10,
+    "bytes": 6851478
+  },
+  "mods/tracks/race/wii-dry-dry-ruins": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/a7o2AbRD#6OUrnCqObZ1qvbKFNRddhg",
+    "inside": "Wii DryDryRuins v1.2.zip",
+    "root": "trackinfo.ini",
+    "files": 13,
+    "bytes": 6826300,
+    "sha256": "54adba21c95c88dfdcb9e330aee53f46ea6cea89f46d3d4c85fdb721059676c8"
+  },
+  "mods/tracks/race/snes-donut-plains-3": {
+    "from": "drive",
+    "id": "1xXfKHGa7U-MOQ5J2XKoWtbb8cNINHM-i",
+    "root": "trackinfo.ini",
+    "sha256": "e1a6f3b6d8a162179e32acf21de6342f6bdcbfe2f17f7e956beb695829b2bda4",
+    "files": 30,
+    "bytes": 74365715
+  },
+  "mods/tracks/race/gp-waluigi-stadium": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Race Courses/4 - GP/GP-WaluigiStadium",
+    "root": "trackinfo.ini",
+    "sha256": "4cef0344bf118e2b543a95b934cb99288d519a5a7f10da3afbc37aa9ecb21636",
+    "files": 30,
+    "bytes": 17098889
+  },
+  "mods/tracks/race/wii-dk-summit": {
+    "from": "drive",
+    "id": "1Kwqeu-aSVkP9LAoWoGoLdcSjHY3CPhaZ",
+    "root": "trackinfo.ini",
+    "sha256": "2c6b44dfc3b5903c707c369cabab825f3c807d76b68481ed3e7cc73a6dd9103d",
+    "files": 14,
+    "bytes": 19045374
+  },
+  "mods/tracks/race/n64-bowsers-castle": {
+    "from": "drive",
+    "id": "11G9paAluXbcX4ysqNpTx3BqiWRNuOzID",
+    "root": "trackinfo.ini",
+    "sha256": "1bd2a9f6e21b16e7f3d8791197edcdb03197976260362b8f3860243ad5a03d2a",
+    "files": 8,
+    "bytes": 49878569
+  },
+  "mods/tracks/battle/snes-battle-course-1": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Battle Courses/SNES-BattleCourse1",
+    "root": "trackinfo.ini",
+    "sha256": "1fb330179d9f6c9808e998bb2ada9743e1046451902b03a65ee82f5fd963f6d3",
+    "files": 28,
+    "bytes": 1831835
+  },
+  "mods/tracks/battle/snes-battle-course-2": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Battle Courses/SNES-BattleCourse2",
+    "root": "trackinfo.ini",
+    "sha256": "edf163d6d5e1e1b2016682d246943f17d8d867fa901808a23804d2be91de2345",
+    "files": 28,
+    "bytes": 1931655
+  },
+  "mods/tracks/battle/snes-battle-course-3": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Battle Courses/SNES-BattleCourse3",
+    "root": "trackinfo.ini",
+    "sha256": "7a5bf8a30f6b32016fb7a50e83811901cf33aa0d18b5dc0176e39b5d660f55f0",
+    "files": 8,
+    "bytes": 1171302
+  },
+  "mods/tracks/battle/snes-battle-course-4": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Battle Courses/SNES-BattleCourse4",
+    "root": "trackinfo.ini",
+    "sha256": "51f49af9b02ffeebe6b8c8528291f4c2520138d450214e6f22345e80051e4ada",
+    "files": 28,
+    "bytes": 2136175
+  },
+  "mods/tracks/battle/gba-battle-course-1": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Battle Courses/GBA-BattleCourse1",
+    "root": "trackinfo.ini",
+    "sha256": "dcef9a710f43ba7c3954267d86a9216f272085bb524c55cf0e7d0a6be9b770f8",
+    "files": 28,
+    "bytes": 1659230
+  },
+  "mods/tracks/battle/gba-battle-course-2-us": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Battle Courses/GBA-BattleCourse2US",
+    "root": "trackinfo.ini",
+    "sha256": "5fadf17fa37baabc166b289c47c96691cf5a01f5557cf4408875edc972f97e82",
+    "files": 28,
+    "bytes": 2616157
+  },
+  "mods/tracks/battle/gba-battle-course-3": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Battle Courses/GBA-BattleCourse3",
+    "root": "trackinfo.ini",
+    "sha256": "828ecde7d846f94df4e4a089fe82bb08bdd02280e50204221c31b176ff37855d",
+    "files": 28,
+    "bytes": 2676199
+  },
+  "mods/tracks/battle/gba-battle-course-4": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Battle Courses/GBA-BattleCourse4",
+    "root": "trackinfo.ini",
+    "sha256": "bc7248d64d2d4d8e638fe264fd2ee965844ff2db415cea5ffd78d21780e28aa1",
+    "files": 28,
+    "bytes": 1954032
+  },
+  "mods/tracks/battle/n64-big-donut": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Battle Courses/N64-BigDonut",
+    "root": "trackinfo.ini",
+    "sha256": "c361d809072679e793995acf23fa4e1ad7d4e301f066bb75f27c8e013aebbff0",
+    "files": 28,
+    "bytes": 3092384
+  },
+  "mods/tracks/battle/n64-block-fort": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Battle Courses/N64-BlockFort",
+    "root": "trackinfo.ini",
+    "sha256": "d7f6827549b0ad7c593e2f80ef5e63251d394b4ca530fb234adf1004a6aa5ddf",
+    "files": 28,
+    "bytes": 2334355
+  },
+  "mods/tracks/battle/n64-skyscraper": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Battle Courses/N64-Skyscraper",
+    "root": "trackinfo.ini",
+    "sha256": "c16a1b9f58d2130c7ac06fc39e1f5d7bcac61f506113936260e0f9dd984734f0",
+    "files": 28,
+    "bytes": 2113815
+  },
+  "mods/tracks/battle/n64-double-deck": {
+    "from": "mega",
+    "link": "https://mega.nz/file/NalkQDaY#VO9ynBcXsI4dMX7jlRSu25oQGd8TypR81Md8t-gj8xs",
+    "root": "trackinfo.ini",
+    "sha256": "b8f1559eccb779590022e3f0176187607e0b6e8208eeaf1326f26eb2b10ced63",
+    "files": 4,
+    "bytes": 1171494
+  },
+  "mods/tracks/battle/ds-palm-shore": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Battle Courses/DS-PalmShore",
+    "root": "trackinfo.ini",
+    "sha256": "05ada1cbe33b28fdce0afe4266684e2cb8e21e82dbbcdde280cf65a41f5802cb",
+    "files": 28,
+    "bytes": 3032481
+  },
+  "mods/tracks/battle/ds-twilight-house": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Battle Courses/DS-TwilightHouse",
+    "root": "trackinfo.ini",
+    "sha256": "d656a5ab816e75738b8ad4bf69bc748e74fd4177328c0d2af4e108ad628c1d19",
+    "files": 28,
+    "bytes": 2981060
+  },
+  "mods/tracks/battle/ds-nintendo-ds": {
+    "from": "mega",
+    "link": "https://mega.nz/file/lDNhSADT#E8G5g5PCyadXQbEvVrXeOl_cilwJzHDKsR9hMcIRAgs",
+    "root": "trackinfo.ini",
+    "sha256": "4ed264d0e718c1279f58c978bf614496514382a420f980a5e1de39a4f6574e0d",
+    "files": 4,
+    "bytes": 728563
+  },
+  "mods/tracks/battle/ds-tart-top": {
+    "from": "mega",
+    "link": "https://mega.nz/file/7xRFHaQZ#0AQbpKnj2xANMnDwKGtwZAeax-5LbNrxOcVFoGTtnHY",
+    "root": "trackinfo.ini",
+    "sha256": "ed2466c0ee8cb6abd8f5e0392151f410b1a1aff75ac721124afc3aec22789ba2",
+    "files": 43,
+    "bytes": 1442481
+  },
+  "mods/tracks/battle/wii-block-plaza": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Battle Courses/Wii-BlockPlaza",
+    "root": "trackinfo.ini",
+    "sha256": "476aca8e8b209e74e64647d5070f8b5bfcc2bf95862b1f41e2c869e500a277da",
+    "files": 28,
+    "bytes": 4643428
+  },
+  "mods/tracks/battle/wii-delfino-pier": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Battle Courses/Wii-DelfinoPier",
+    "root": "trackinfo.ini",
+    "sha256": "0f763c7e7e063ce21f415ee6dfad868b1b7d614b7d1c2c6ce9c6700c6443c92f",
+    "files": 28,
+    "bytes": 3296857
+  },
+  "mods/tracks/battle/wii-thwomp-desert": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Battle Courses/Wii-ThwompDesert",
+    "root": "trackinfo.ini",
+    "sha256": "7c23a94a0ab3859fe4dc4836b2b579394945bc4bd5aea5eab57ba94263eb54b7",
+    "files": 28,
+    "bytes": 3874210
+  },
+  "mods/tracks/battle/wii-chain-chomp-wheel": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Battle Courses/Wii-ChainChompWheel",
+    "root": "trackinfo.ini",
+    "sha256": "91b760314afd9f7174fc258bf7f9f22f24601949b5083f8ea5e8d3934a4a1a99",
+    "files": 28,
+    "bytes": 4906980
+  },
+  "mods/tracks/battle/wii-funky-stadium": {
+    "from": "drive",
+    "id": "1XsVFWYQle1mxUCuIl03oXvJnqhEvLCUn",
+    "root": "trackinfo.ini",
+    "sha256": "810d4a2b7a00edc218f96ca5494474fe0c76f4b47dd0ca00762273f96642836e",
+    "files": 22,
+    "bytes": 4616939
+  },
+  "mods/tracks/battle/3ds-sherbet-rink": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Battle Courses/3DS-SherbetRink",
+    "root": "trackinfo.ini",
+    "sha256": "9ac665b6eeffa7973f9428510cd6aefc274b04cebb15c981debbce6684079366",
+    "files": 28,
+    "bytes": 3029921
+  },
+  "mods/tracks/battle/3ds-honeybee-hive": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Battle Courses/3DS-HoneybeeHive",
+    "root": "trackinfo.ini",
+    "sha256": "14c9736211ee699efdc366c22188e2efc5343fa16ad55373163adf3a5dc3b4e3",
+    "files": 28,
+    "bytes": 2516646
+  },
+  "mods/tracks/battle/3ds-wuhu-town": {
+    "from": "mega",
+    "link": "https://mega.nz/folder/4AphmKxJ#WFPIuk8RLBeZMjLfYKyn5Q",
+    "inside": "Battle Courses/3DS-WuhuTown",
+    "root": "trackinfo.ini",
+    "sha256": "f38973205fd69f05f32a29658a90c33d86b87d793897a50aa550cfeb3f4483a7",
+    "files": 28,
+    "bytes": 2521024
+  },
+  "mods/tracks/battle/battle-fort": {
+    "from": "drive",
+    "id": "1vuV2Lhqx3utJ0RrgQyKbVVTM0u8ubytP",
+    "root": "trackinfo.ini",
+    "sha256": "98ffd5083f957cf7e21ce524ebd8b6b4cba27f908ef1dccf2f862f8a05e2cb6e",
+    "files": 7,
+    "bytes": 1911201
+  },
+  "mods/tracks/battle/hyrule-castle": {
+    "from": "drive",
+    "id": "1Mc0Wzx-6du77tYt0rOebiYb4i6ucKTE4",
+    "root": "trackinfo.ini",
+    "sha256": "aa4ac9d87f7df98be4dba4559a7350480d74562ab4c9ebfd5112994fc2d08179",
+    "files": 22,
+    "bytes": 4498802
+  },
+  "mods/tracks/battle/final-destination": {
+    "from": "drive",
+    "id": "1ltfi4krF-rJpniX8hzOG3Tx7bWjin4bo",
+    "root": "trackinfo.ini",
+    "sha256": "59d0e5e41d0287dca52718c60cb1afe1b001c40fb8d6a1ea8785571975de2760",
+    "files": 27,
+    "bytes": 2465032
+  },
+  "mods/tracks/battle/cloud-castle": {
+    "from": "drive",
+    "id": "18OYngpdo3HnDagbZyHy9uHrzxUY8ImNS",
+    "root": "trackinfo.ini",
+    "sha256": "f09e45540780ac7f823f5f951f07ed26ddeb50850859aebdb39b8d30f7c97fbb",
+    "files": 27,
+    "bytes": 1339162
+  },
+  "mods/tracks/battle/plumbing-plaza": {
+    "from": "drive",
+    "id": "1p0MRy1_2I07weXD67odYeMSpdodOiBnm",
+    "root": "trackinfo.ini",
+    "sha256": "ae2a25100df0fa80734b8bbf4da37ac485d7da40f75d30dbebd24794c841084e",
+    "files": 33,
+    "bytes": 2869498
+  },
+  "mods/tracks/battle/rainbow-rally": {
+    "from": "drive",
+    "id": "1gQf80Ab7QQfanUxwpdrdTJJmzaLRPxs0",
+    "root": "trackinfo.ini",
+    "sha256": "6d5bc75f0f39f3165551b77f699d10b6b8029e03abee3a0686c261ae087cf672",
+    "files": 27,
+    "bytes": 4195521
+  },
+  "mods/fatfs": {
+    "from": "url",
+    "url": "https://elm-chan.org/fsw/ff/arc/ff16.zip",
+    "mirrors": [{"from": "url", "url": "https://web.archive.org/web/2025id_/https://elm-chan.org/fsw/ff/arc/ff16.zip"}],
+    "root": "ff.c",
+    "sha256": "131cdd0c164dbb8e40f2b071f142875065872e7065e82b7d86105c7debd56c32",
+    "files": 9,
+    "bytes": 2301151
+  }
+}

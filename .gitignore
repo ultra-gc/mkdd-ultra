@@ -1,0 +1,10 @@
+# Made by setup and build: third-party files, the build, and tools/, iso/ and reference/ when they live in the repo
+/mods/
+build/
+/tools/
+/iso/
+/reference/
+__pycache__/
+.DS_Store
+/ultra/art/title_wallpaper.webp
+/ultra/art/title_logo.webp
