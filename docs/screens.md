@@ -72,7 +72,7 @@ bank's wave table. In SelectVoice, which X and Y rewrite while it is loaded, the
 
 ## Credits
 
-`CREDITS` in `src/menus/credits.c` is kept in line with `ultra/CREDITS.md` by hand.
+`CREDITS` in `src/menus/credits.c` is kept in line with `CREDITS.md` by hand.
 
 The courses screen behind X on SETTINGS uses the same line drawing. It lists each source (DISC, then the card's port
 from `SD_PORTS`) with its packs and the number of courses in their cups and stage pages, then the courses that aren't

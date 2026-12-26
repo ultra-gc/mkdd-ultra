@@ -20,6 +20,27 @@ release. `./ultra.sh sd` makes the two SD card ZIPs.
 
 ## Tests
 
+| Command | What it does |
+|---|---|
+| `./ultra.sh test` | drives a race in Dolphin into the final lap and checks for a crash and the final lap's music |
+| `./ultra.sh mem`, `mem4` | the same race with 1 or 4 players, and reports free memory |
+| `./ultra.sh rules` | turns every rule and setting one step and checks that the race picks each up |
+| `./ultra.sh skins` | picks the next skin for every player and reports free memory |
+| `./ultra.sh courses [--wii] [slot ...]` | drives every Retro Pack course and stage with four players |
+| `./ultra.sh cup [--wii]` | plays a one lap Grand Prix with 1 to 4 players, through the award ceremony |
+| `./ultra.sh dol` | plays boot.dol in GameCube and Wii mode, from the disc and from disc images on SD cards |
+| `./ultra.sh lantest [--wii] <spec>` | two Dolphins play LAN by `tests/lan/<spec>.json` and check their races stay in sync |
+| `./ultra.sh stress [run ...]` | plays every course with random rules and game modes, to find crashes |
+| `./ultra.sh packages` | checks that the site's course ZIP check and pak writer agree with the game's |
+| `./ultra.sh unit` | runs the C unit tests on the host (also part of every build when a C compiler is found) |
+| `./ultra.sh same` | checks that a cleanup still builds the same DOL as `HEAD` |
+| `./ultra.sh same --disc` | checks that the ISO is byte for byte the one saved with `same --disc --keep`, and lists the files that differ |
+
+The Dolphin tests need Felk's Dolphin with Python scripting, which `setup` builds from
+[dolphin-scripting](https://github.com/ultra-gc/dolphin-scripting). That takes `brew install cmake ninja pkg-config
+qt libusb` on macOS and Visual Studio's "Desktop development with C++" on Windows. `unit` needs a C compiler, on
+Windows `winget install MartinStorsjo.LLVM-MinGW.UCRT`. The header of `ultra.sh` lists every command.
+
 Every test command builds first. Since a build replaces the ISO the other tests read, build once before starting
 several test commands side by side.
 
@@ -94,7 +115,7 @@ SELECT MODE, so run a failed spec again before looking into it.
 caches. `build_ultra` in `ultra.sh` only remakes what changed, judged by file times (`stale` in `geckokit/env.sh`) and
 by the kind of build (debug, custom courses, no pack) kept in `build/ultra/built`. Deleting `build/ultra/disc/`
 rebuilds the disc's files. The retail ISO is never unpacked: `Disc` (`geckokit/geckokit/disc/`) reads it with
-`build/ultra/disc/` as an overlay, and each step writes only the files it changes there. README lists the steps.
+`build/ultra/disc/` as an overlay, and each step writes only the files it changes there.
 
 - `ultra/retro_pack.py` writes the Retro Pack to `build/ultra/retro-pack/`: a ZIP per package of `RETRO` in
   `ultra/pages.py` and `retro.ini`, plus `build/ultra/stats.json` with the courses' stats for the code. It has its own
@@ -116,6 +137,21 @@ rebuilds the disc's files. The retail ISO is never unpacked: `Disc` (`geckokit/g
 - `ultra/course_pak.py` makes the disc's `mkddu/courses.pak` from the pack.
 - `ultra/iso.py` puts what a boot reads at the end of the disc, in the order it is read (`ultra/disc_order.txt`). The
   same input always gives the same bytes.
+
+### The steps
+
+`build_ultra` in `ultra.sh` runs these steps:
+
+1. `ultra/retro_pack.py` makes the Retro Pack from the course packages in `mods/tracks/` that `ultra/pages.py` lists,
+   with their music converted to ADPCM (`ultra/music.py`, in the stream layout of XAYRGA's jatast). It goes on the
+   disc as a pack of custom courses (`docs/custom-courses.md`).
+2. `ultra/menus.py` makes the menu images and the title screen, `ultra/skins.py` the skins and `ultra/banner.py` the
+   banner. `ultra/course_pak.py` packs the Retro Pack into the disc's `mkddu/courses.pak`.
+3. `ultra/dol_patch.py` compiles `ultra/src/` into `main.dol`. Each hook line above a function names the call or
+   instruction in the game that it replaces, and the build checks every replaced word against retail, so a wrong
+   address stops the build instead of crashing the game.
+4. `ultra/boot_dol.py` builds `boot.dol` from the same code, and `ultra/dol_files.py` appends our files to it.
+5. `ultra/iso.py` writes the ISO.
 
 ### boot.dol
 
@@ -139,8 +175,29 @@ on (`boot_iso.emulation_off`).
 
 `./ultra.sh sd` makes two ZIPs to unpack onto an SD card (`ultra/sd_card.py`): one with `boot.dol`, `meta.xml` and
 `icon.png` in `apps/mkddu`, and one with the Retro Pack in `mkddu/courses`, which a player only downloads again when
-the pack changes. A release's downloads are these ZIPs, encrypted with the site's code. The icon is 128x48, the only
+the pack changes. A release's downloads are these ZIPs, encrypted. The icon is 128x48, the only
 size the Homebrew Channel shows, made by `ultra/banner.py --icon`.
+
+## Folders
+
+| Path | Contents |
+|---|---|
+| `ultra.sh` | every command |
+| `ultra/` | the build (Python) |
+| `ultra/src/` | the C code that goes into the game |
+| `ultra/src/storage/` | reading our files: SD adapters, the Wii's SD slot, USB, Swiss, a GC Loader, a disc image on a card, and the virtual memory card |
+| `ultra/src/custom/` | custom courses: packs, ZIPs, the CUSTOM pages |
+| `ultra/unit/` | C unit tests that run on the host |
+| `ultra/loader/` | the boot.dol program (pages, menu, settings and look) on geckokit's loader helpers; `ultra/boot_dol.py` builds it |
+| `tests/` | Dolphin tests and their plans |
+| `docs/` | a doc per subject, listed in `ultra.md` |
+| `research/` | function names for Ghidra and a viewer for the battle bots' map |
+| `third-party.json` | every third-party file with its source and SHA-256, fetched into `mods/` and `ultra/art/` |
+| `geckokit/` | [Geckokit](https://github.com/ultra-gc/geckokit), the shared build and test tooling (submodule) |
+| `dolphin/GM4EJ8.ini` | Dolphin settings for the disc (16:9 from the first frame) |
+
+To put your own course ZIPs on the disc in place of the Retro Pack, build with `ULTRA_CUSTOM_COURSES=<folder>`. They
+can also go on an SD card afterwards (`docs/custom-courses.md`).
 
 ## The code
 
@@ -195,7 +252,7 @@ fields of `SequenceInfo`.
 ## Adding a skin
 
 A character or kart mod from mkdd.org goes in `third-party.json` (unpacked to `mods/skins/<author>-<name>/`) and in
-`KART_SKINS` or `CHARACTER_SKINS` of `ultra/skins.py` with a short label, and its maker goes in `ultra/CREDITS.md`.
+`KART_SKINS` or `CHARACTER_SKINS` of `ultra/skins.py` with a short label, and its maker goes in `CREDITS.md`.
 "Skins" in `docs/screens.md` says what a mod may contain. Check the memory with `ultra.sh skins`.
 
 A character mod's `audio_waves/SelectVoice`, `Voice` and `CommendationVoice` replace that character's voices. Every
