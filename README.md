@@ -2,7 +2,7 @@
 
 A Mario Kart: Double Dash mod made for fun, for real GameCube hardware, the Wii and Dolphin.
 
-![The cup select with the Retro Pack](https://ultra-gc.github.io/mkdd/img/cup-select.jpg)
+![The Ultra menu](https://ultra-gc.github.io/mkdd/img/ultra-menu.jpg)
 
 - 80 retro courses and 30 battle stages, and you can add your own from an SD card
 - seven new game modes and more than 30 rules and settings in an in-game menu
