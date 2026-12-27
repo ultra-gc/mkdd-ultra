@@ -11,7 +11,7 @@ A Mario Kart: Double Dash mod made for fun, for real GameCube hardware, the Wii 
 - 70 skins
 
 **[Download it and see everything it does on the site](https://ultra-gc.github.io/mkdd/)**. The rest of this page is
-for people who want to build or change it.
+for people who want to build or change it. Password: mkdduisfun
 
 ## Not an official Nintendo product
 
